@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="AhmadMCer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Sugeng Ambal Warsa Mama</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+  <div id="box" class="box">
+    <div class="tape-horizontal"></div>
+    <div class="tape-vertical"></div>
+    <div class="ribbon" onclick="ribbonClick()"><img src="assets/image/ribbon_pink.svg"></img></div>
+  </div>
+
+  <div class="background-container">
+    <div class="background">
+      <img src="assets/image/shine_background_pink.png">
+    </div>
+    <div id="stars" class="stars"></div>
+  </div>
+
+  <div class="content">
+    <img src="assets/image/mama.jpg" onclick="moveStars()">
+    <h2>HBD Mama!</h2>
+    <h1>44th Birthday</h1>
+  </div>
+
+  <div class="gift-card-open">
+    <button onclick="openGiftCard()">
+      <i class="fas fa-gift fa-2x"></i>
+    </button>
+  </div>
+
+  <div class="credit">
+    <a href="https://ahmadmcer.github.io/" target="_blank">
+      <img src="assets/image/amc_icon.png">
+    </a>
+  </div>
+
+  <div id="gift-card" class="gift-card">
+    <p>
+      To Dearest Mama at 44! 🎉<br><br>
+      Forty-four years have swiftly passed, Yet your steps remain steadfast. In every prayer and drop of sweat, You gave us hope without regret.<br><br>
+      Your weary face still shines so bright, Filled with love, a guiding light. In your embrace and words so true, We find the peace that carries us through.<br><br>
+      On this special day we pray, May Allah bless you in every way. With health, long life, and endless grace, Joy and strength in every place.<br><br>
+      Thank you, Mama, for all you’ve done, Your love will shine on like the sun.
+      <button onclick="closeGiftCard()"><i class="fas fa-times fa-3x fa-fw"></i></button>
+    </p>
+  </div>
+
+  <script type="text/javascript" src="script.js"></script>
+</body>
+</html>
